@@ -46,7 +46,8 @@
       }
       window.addEventListener('scroll', check, { passive: true });
       check();
-    })();</script>// hide correpsonding menu item<script>(function () {
+    })();</script><script>// hide corresponding menu item
+    (function () {
       function path(url) {
         return new URL(url, location.href).pathname
           .replace(/index\.html$/, '')
