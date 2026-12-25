@@ -46,4 +46,17 @@
       }
       window.addEventListener('scroll', check, { passive: true });
       check();
+    })();</script>// hide correpsonding menu item<script>(function () {
+      function path(url) {
+        return new URL(url, location.href).pathname
+          .replace(/index\.html$/, '')
+          .toLowerCase();
+      }
+      var here = path(location.href);
+      document.querySelectorAll('.header .dd a').forEach(function (a) {
+        if (path(a.href) === here) {
+          var item = a.closest('li') || a.closest('.dd__group') || a;
+          item.style.display = 'none';
+        }
+      });
     })();</script></body></html>
