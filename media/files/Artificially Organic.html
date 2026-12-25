@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arcs</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #f3eee2; font-family: serif; }
+  canvas { display: block; touch-action: none; }
+  #hint { position: fixed; top: 50%; width: 100%; text-align: center; color: #1f2a44; pointer-events: none; }
+</style>
+<script src="https://cdn.jsdelivr.net/npm/p5@1.11.13/lib/p5.min.js"></script>
+</head>
+<body>
+<div id="hint">Click or tap to begin</div>
+
+<script>
+const PAPER = '#f3eee2';
+const INK = '#1f2a44';
+const ACCENT = '#b5452f';
+const MAX_ARCS = 180;   // the piece ends here
+const SPEED = 2;        // segments per frame
+const ENDING = 15;      // how many final arcs fade out
+
+let arc_, angle, prevX, prevY, arcCount = 0, travelled = 0;
+let margin, drawing = false;
+let tint = 0;          // 0 = navy, 1 = rust
+const FADE = 0.012;    // smaller = longer gradient
+
+function setup() {
+  createCanvas(windowWidth, windowHeight);
+  margin = min(width, height) * 0.09;
+  paintPaper();
+}
+
+function paintPaper() {
+  background(PAPER);
+  noStroke();
+  for (let i = 0; i < width * height / 60; i++) {
+    fill(90, 70, 40, random(8, 22));
+    circle(random(width), random(height), random(0.5, 1.5));
+  }
+}
+
+function draw() {
+  if (!drawing) return;
+  for (let i = 0; i < SPEED && drawing; i++) step();
+}
+
+function step() {
+  const a = arc_;
+  const next = angle + a.dir * min(3 / a.r, abs(a.end - angle));
+  const x = a.cx + a.r * cos(next);
+  const y = a.cy + a.r * sin(next);
+
+  tint += constrain(a.target - tint, -FADE, FADE);
+  const c = lerpColor(color(INK), color(ACCENT), tint);
+  // 1 for most of the drawing, sliding to 0 over the final arcs
+  const left = MAX_ARCS - arcCount + abs(a.end - next) / a.len;
+  const fade = constrain(left / ENDING, 0, 1);
+  c.setAlpha(215 * fade);
+  strokeCap(SQUARE);
+  stroke(c);
+  strokeWeight(map(noise(travelled * 0.004), 0.2, 0.8, 0.3, 3.5, true) * lerp(0.3, 1, fade));
+  line(prevX, prevY, x, y);
+
+  travelled += 3;
+  prevX = x;
+  prevY = y;
+  angle = next;
+  if (abs(a.end - angle) < 0.0001) nextArc();
+}
+
+function fits(cx, cy, r) {
+  return cx - r >= margin && cx + r <= width - margin &&
+         cy - r >= margin && cy + r <= height - margin;
+}
+
+function makeArc(cx, cy, r, start, dir) {
+  arcCount++;
+  angle = start;
+  const len = random(PI / 2, PI * 1.5);
+  arc_ = { cx, cy, r, dir,
+           len, end: start + dir * len,
+           target: random() < 0.15 ? 1 : 0 };
+}
+
+// The new circle touches the old one, so the line never kinks
+function nextArc() {
+  if (arcCount >= MAX_ARCS) { drawing = false; return; }
+  const a = arc_;
+  const ux = cos(angle), uy = sin(angle);
+  for (let i = 0; i < 30; i++) {
+    const r = random(18, 160);
+    const flip = random() < 0.7;
+    const d = flip ? a.r + r : a.r - r;
+    const cx = a.cx + d * ux, cy = a.cy + d * uy;
+    if (fits(cx, cy, r)) {
+      makeArc(cx, cy, r, flip ? angle + PI : angle, flip ? -a.dir : a.dir);
+      return;
+    }
+  }
+  // fallback: a tighter turn inside the current circle always fits
+  const r = a.r * 0.7;
+  makeArc(a.cx + (a.r - r) * ux, a.cy + (a.r - r) * uy, r, angle, a.dir);
+}
+
+function mousePressed(e) {
+  if (drawing) return;
+  if (arcCount > 0) {   // finished: clear and begin again
+    arcCount = 0;
+    tint = 0;
+    paintPaper();
+  }
+  document.getElementById('hint').hidden = true;
+  const r = 60;
+  const cx = constrain(mouseX - r, margin + r, width - margin - r);
+  const cy = constrain(mouseY, margin + r, height - margin - r);
+  makeArc(cx, cy, r, 0, random([1, -1]));
+  prevX = cx + r;
+  prevY = cy;
+  drawing = true;
+}
+
+</script>
+</body>
+</html>

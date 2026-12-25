@@ -1,0 +1,182 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "Cyan Chao",
+    "description": "",
+    "home_page_url": "https://cyancumulus.github.io/portfolio",
+    "feed_url": "https://cyancumulus.github.io/portfolio/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "Cyan Chao"
+    },
+    "items": [
+        {
+            "id": "https://cyancumulus.github.io/portfolio/portrait_2026/",
+            "url": "https://cyancumulus.github.io/portfolio/portrait_2026/",
+            "title": "Portrait_2026",
+            "summary": "Portrait_2026_2, December 2026. Digital, 5 x 7 in.",
+            "content_html": "\n    <figure class=\"post__image post__image--center\">\n      <img loading=\"lazy\" src=\"https://cyancumulus.github.io/portfolio/media/posts/33/IMG_4442-2-3.JPG\" height=\"2097\" width=\"1498\" alt=\"\"  sizes=\"(max-width: 1024px) 100vw, 1024px\" srcset=\"https://cyancumulus.github.io/portfolio/media/posts/33/responsive/IMG_4442-2-3-xs.JPG 300w ,https://cyancumulus.github.io/portfolio/media/posts/33/responsive/IMG_4442-2-3-sm.JPG 480w ,https://cyancumulus.github.io/portfolio/media/posts/33/responsive/IMG_4442-2-3-md.JPG 768w ,https://cyancumulus.github.io/portfolio/media/posts/33/responsive/IMG_4442-2-3-lg.JPG 1024w\">\n      <figcaption>Portrait_2026_2, December 2026. Digital, 5 x 7 in.</figcaption>\n    </figure>",
+            "image": "https://cyancumulus.github.io/portfolio/media/posts/33/IMG_4442-2.JPG",
+            "author": {
+                "name": "Cyan Chao"
+            },
+            "tags": [
+                   "Illustration",
+                   "Digital"
+            ],
+            "date_published": "2026-12-24T17:07:48-08:00",
+            "date_modified": "2026-12-24T17:07:48-08:00"
+        },
+        {
+            "id": "https://cyancumulus.github.io/portfolio/megalopolis/",
+            "url": "https://cyancumulus.github.io/portfolio/megalopolis/",
+            "title": "Megalopolis",
+            "content_html": "\n  <p>\n    \n  </p>",
+            "image": "https://cyancumulus.github.io/portfolio/media/posts/28/Megalopolis-copy.JPG",
+            "author": {
+                "name": "Cyan Chao"
+            },
+            "tags": [
+                   "Illustration",
+                   "Digital"
+            ],
+            "date_published": "2026-12-23T19:08:00-08:00",
+            "date_modified": "2026-12-23T19:09:37-08:00"
+        },
+        {
+            "id": "https://cyancumulus.github.io/portfolio/betwixt-and-between/",
+            "url": "https://cyancumulus.github.io/portfolio/betwixt-and-between/",
+            "title": "Betwixt and Between ",
+            "summary": "Cyan Chao, the scavenger November 24, 2026. I live a life between&hellip;",
+            "content_html": "<div><div class=\"banner-BB_b\"></div></div>\n\n  <p>\n    Cyan Chao, the scavenger <br>November 24, 2026.<br>\n  </p>\n\n  <p>\n    I live a life between people, locations, and ideologies. Between the physical and the immaterial. This series of works is not a projection, but a fabrication of what I see and experience. A reenactment. A transformed presentation of my other sides. A Frankenstein of my own.<br>\n  </p>\n\n  <p>\n    I am a different person in every distinct moment. I am an assembly of what remains from my past, combined with what is new in the present. Whenever I look back, I am looking through the lens of time, searching for whatever is left behind. I am a scavenger. My past selves, who experienced those events, are now dead. My later selves, who looked back, reinterpreted those experiences, and gave them new bodies, are also dead. As new selves emerge, my present selves, who are developing this statement at this very moment, are dying at the same time.<br>\n  </p>\n\n  <p>\n    The meanings of these events are lost. But through scavenging, they are now archived and renovated once again in my momentary memory. Although they are destined to perish along with my current self in no time, they are brought closer to my future selves, waiting to be picked up and revisited once again.<br>\n  </p>\n\n  <p>\n    This series of works is a byproduct of my  scavenging process. They have been resurrected by the scavenger and are now displayed on the walls for public appreciation and execution.<br>\n  </p>\n\n  <p>\n    This is what I saw.&nbsp;<br>Or what I think I saw. <br>And it is what I see now.\n  </p>\n\n    <figure class=\"img-left post__image post__image--center\">\n      <img loading=\"lazy\" src=\"https://cyancumulus.github.io/portfolio/media/posts/5/Block-1-Mouth-copy-2.jpg\" height=\"1471\" width=\"2000\" alt=\"\"  sizes=\"(max-width: 1024px) 100vw, 1024px\" srcset=\"https://cyancumulus.github.io/portfolio/media/posts/5/responsive/Block-1-Mouth-copy-2-xs.jpg 300w ,https://cyancumulus.github.io/portfolio/media/posts/5/responsive/Block-1-Mouth-copy-2-sm.jpg 480w ,https://cyancumulus.github.io/portfolio/media/posts/5/responsive/Block-1-Mouth-copy-2-md.jpg 768w ,https://cyancumulus.github.io/portfolio/media/posts/5/responsive/Block-1-Mouth-copy-2-lg.jpg 1024w\">\n      <figcaption>Block (1): Mouth, November 2026. Acrylic on Canvas, 7 x 5 in.</figcaption>\n    </figure>\n\n    <figure class=\"img-right post__image post__image--center\">\n      <img loading=\"lazy\" src=\"https://cyancumulus.github.io/portfolio/media/posts/5/Block-2-Left-Eye-copy.jpg\" height=\"1475\" width=\"2000\" alt=\"\"  sizes=\"(max-width: 1024px) 100vw, 1024px\" srcset=\"https://cyancumulus.github.io/portfolio/media/posts/5/responsive/Block-2-Left-Eye-copy-xs.jpg 300w ,https://cyancumulus.github.io/portfolio/media/posts/5/responsive/Block-2-Left-Eye-copy-sm.jpg 480w ,https://cyancumulus.github.io/portfolio/media/posts/5/responsive/Block-2-Left-Eye-copy-md.jpg 768w ,https://cyancumulus.github.io/portfolio/media/posts/5/responsive/Block-2-Left-Eye-copy-lg.jpg 1024w\">\n      <figcaption>Block (2): Left Eye, November 2026. Acrylic on Canvas, 7 x 5 in.</figcaption>\n    </figure>\n\n    <figure class=\"img-left post__image post__image--center\">\n      <img loading=\"lazy\" src=\"https://cyancumulus.github.io/portfolio/media/posts/5/Block-3-Right-Ear-copy.jpg\" height=\"2000\" width=\"1554\" alt=\"\"  sizes=\"(max-width: 1024px) 100vw, 1024px\" srcset=\"https://cyancumulus.github.io/portfolio/media/posts/5/responsive/Block-3-Right-Ear-copy-xs.jpg 300w ,https://cyancumulus.github.io/portfolio/media/posts/5/responsive/Block-3-Right-Ear-copy-sm.jpg 480w ,https://cyancumulus.github.io/portfolio/media/posts/5/responsive/Block-3-Right-Ear-copy-md.jpg 768w ,https://cyancumulus.github.io/portfolio/media/posts/5/responsive/Block-3-Right-Ear-copy-lg.jpg 1024w\">\n      <figcaption>Block (3): Right Ear, November 2026. Acrylic on Canvas, 7 x 5 in.</figcaption>\n    </figure>\n\n  <p>\n    I have a love-hate relationship with my life and this world.<br>I am a fragmented person stuck between worlds and labels.<br>\n  </p>\n\n  <p>\n    Between&nbsp;<br>ideologies and identities.<br>time and space.<br>dreams and reality.\n  </p>\n\n  <p>\n    I wield art. I seek solutions.<br>But all I found were pieces of myself all over the world.&nbsp;\n  </p>\n\n  <p>\n    Lost.\n  </p>\n\n    <figure class=\"post__image post__image--center\">\n      <img loading=\"lazy\" src=\"https://cyancumulus.github.io/portfolio/media/posts/5/IMG_4430.JPG\" height=\"2250\" width=\"4140\" alt=\"\"  sizes=\"(max-width: 1024px) 100vw, 1024px\" srcset=\"https://cyancumulus.github.io/portfolio/media/posts/5/responsive/IMG_4430-xs.JPG 300w ,https://cyancumulus.github.io/portfolio/media/posts/5/responsive/IMG_4430-sm.JPG 480w ,https://cyancumulus.github.io/portfolio/media/posts/5/responsive/IMG_4430-md.JPG 768w ,https://cyancumulus.github.io/portfolio/media/posts/5/responsive/IMG_4430-lg.JPG 1024w\">\n      <figcaption>Distant Illusion, November 2026. Digital, Paper on Wood block, 13.8 x 7.5 in.</figcaption>\n    </figure>\n\n    <figure class=\"post__image post__image--center\">\n      <img loading=\"lazy\" src=\"https://cyancumulus.github.io/portfolio/media/posts/5/Apartments-Apart-copy.jpg\" height=\"2000\" width=\"1626\" alt=\"\"  sizes=\"(max-width: 1024px) 100vw, 1024px\" srcset=\"https://cyancumulus.github.io/portfolio/media/posts/5/responsive/Apartments-Apart-copy-xs.jpg 300w ,https://cyancumulus.github.io/portfolio/media/posts/5/responsive/Apartments-Apart-copy-sm.jpg 480w ,https://cyancumulus.github.io/portfolio/media/posts/5/responsive/Apartments-Apart-copy-md.jpg 768w ,https://cyancumulus.github.io/portfolio/media/posts/5/responsive/Apartments-Apart-copy-lg.jpg 1024w\">\n      <figcaption>Apartments Apart, December 2026. Acrylic on Canvas, 16 x 20 in.</figcaption>\n    </figure>\n\n    <figure class=\"post__image post__image--center\">\n      <img loading=\"lazy\" src=\"https://cyancumulus.github.io/portfolio/media/posts/5/Four-Panels-copy.jpg\" height=\"2000\" width=\"1567\" alt=\"\"  sizes=\"(max-width: 1024px) 100vw, 1024px\" srcset=\"https://cyancumulus.github.io/portfolio/media/posts/5/responsive/Four-Panels-copy-xs.jpg 300w ,https://cyancumulus.github.io/portfolio/media/posts/5/responsive/Four-Panels-copy-sm.jpg 480w ,https://cyancumulus.github.io/portfolio/media/posts/5/responsive/Four-Panels-copy-md.jpg 768w ,https://cyancumulus.github.io/portfolio/media/posts/5/responsive/Four-Panels-copy-lg.jpg 1024w\">\n      <figcaption>Four Panels, October 2026. Acrylic on Canvas, 14 x 18 in.</figcaption>\n    </figure>\n\n    <figure class=\"post__image post__image--center\">\n      <img loading=\"lazy\" src=\"https://cyancumulus.github.io/portfolio/media/posts/5/Heres-the-Bone-for-Yoru-Dog-copy.jpg\" height=\"1553\" width=\"2000\" alt=\"\"  sizes=\"(max-width: 1024px) 100vw, 1024px\" srcset=\"https://cyancumulus.github.io/portfolio/media/posts/5/responsive/Heres-the-Bone-for-Yoru-Dog-copy-xs.jpg 300w ,https://cyancumulus.github.io/portfolio/media/posts/5/responsive/Heres-the-Bone-for-Yoru-Dog-copy-sm.jpg 480w ,https://cyancumulus.github.io/portfolio/media/posts/5/responsive/Heres-the-Bone-for-Yoru-Dog-copy-md.jpg 768w ,https://cyancumulus.github.io/portfolio/media/posts/5/responsive/Heres-the-Bone-for-Yoru-Dog-copy-lg.jpg 1024w\">\n      <figcaption>Here’s the Bone for Your Dog, October 2026. Acrylic on Canvas, 14 x 11 in.</figcaption>\n    </figure>\n\n    <figure class=\"post__image post__image--center\">\n      <img loading=\"lazy\" src=\"https://cyancumulus.github.io/portfolio/media/posts/5/No-Hard-Fillings-copy.jpg\" height=\"1550\" width=\"2000\" alt=\"\"  sizes=\"(max-width: 1024px) 100vw, 1024px\" srcset=\"https://cyancumulus.github.io/portfolio/media/posts/5/responsive/No-Hard-Fillings-copy-xs.jpg 300w ,https://cyancumulus.github.io/portfolio/media/posts/5/responsive/No-Hard-Fillings-copy-sm.jpg 480w ,https://cyancumulus.github.io/portfolio/media/posts/5/responsive/No-Hard-Fillings-copy-md.jpg 768w ,https://cyancumulus.github.io/portfolio/media/posts/5/responsive/No-Hard-Fillings-copy-lg.jpg 1024w\">\n      <figcaption>No Hard Fillings, October 2026. Acrylic on Canvas, 14 x 11 in.</figcaption>\n    </figure>\n\n    <figure class=\"post__image post__image--center\">\n      <img loading=\"lazy\" src=\"https://cyancumulus.github.io/portfolio/media/posts/5/Man-Di-Hong-copy.jpg\" height=\"2456\" width=\"2000\" alt=\"\"  sizes=\"(max-width: 1024px) 100vw, 1024px\" srcset=\"https://cyancumulus.github.io/portfolio/media/posts/5/responsive/Man-Di-Hong-copy-xs.jpg 300w ,https://cyancumulus.github.io/portfolio/media/posts/5/responsive/Man-Di-Hong-copy-sm.jpg 480w ,https://cyancumulus.github.io/portfolio/media/posts/5/responsive/Man-Di-Hong-copy-md.jpg 768w ,https://cyancumulus.github.io/portfolio/media/posts/5/responsive/Man-Di-Hong-copy-lg.jpg 1024w\">\n      <figcaption>滿地紅 (Color Red), October 2026. Acrylic on Canvas, 11 x 14 in.</figcaption>\n    </figure>\n\n    <figure class=\"post__image post__image--center\">\n      <img loading=\"lazy\" src=\"https://cyancumulus.github.io/portfolio/media/posts/5/The-Message-from-the-Universe-copy-2.jpg\" height=\"2000\" width=\"2366\" alt=\"\"  sizes=\"(max-width: 1024px) 100vw, 1024px\" srcset=\"https://cyancumulus.github.io/portfolio/media/posts/5/responsive/The-Message-from-the-Universe-copy-2-xs.jpg 300w ,https://cyancumulus.github.io/portfolio/media/posts/5/responsive/The-Message-from-the-Universe-copy-2-sm.jpg 480w ,https://cyancumulus.github.io/portfolio/media/posts/5/responsive/The-Message-from-the-Universe-copy-2-md.jpg 768w ,https://cyancumulus.github.io/portfolio/media/posts/5/responsive/The-Message-from-the-Universe-copy-2-lg.jpg 1024w\">\n      <figcaption>Message from the Universe, September 2026. Acrylic and Oil on Canvas, 14 x 11 in.</figcaption>\n    </figure>",
+            "image": "https://cyancumulus.github.io/portfolio/media/posts/5/Joy-copy.jpg",
+            "author": {
+                "name": "Cyan Chao"
+            },
+            "tags": [
+                   "Series",
+                   "Mixed Media",
+                   "Acrylic"
+            ],
+            "date_published": "2026-12-22T21:19:00-08:00",
+            "date_modified": "2026-12-23T18:49:13-08:00"
+        },
+        {
+            "id": "https://cyancumulus.github.io/portfolio/herbal-pattern/",
+            "url": "https://cyancumulus.github.io/portfolio/herbal-pattern/",
+            "title": "Herbal Pattern",
+            "content_html": "\n  <p>\n    \n  </p>",
+            "image": "https://cyancumulus.github.io/portfolio/media/posts/30/Herbal-Pattern-copy.JPG",
+            "author": {
+                "name": "Cyan Chao"
+            },
+            "tags": [
+                   "Illustration",
+                   "Digital"
+            ],
+            "date_published": "2026-11-23T19:20:00-08:00",
+            "date_modified": "2026-12-23T19:21:35-08:00"
+        },
+        {
+            "id": "https://cyancumulus.github.io/portfolio/in-the-mood-for-love-a-poster/",
+            "url": "https://cyancumulus.github.io/portfolio/in-the-mood-for-love-a-poster/",
+            "title": "In the Mood for Love: a Poster",
+            "summary": "In the Mood for Love: a Poster (stripped), November 2026. Digital, 8.5&hellip;",
+            "content_html": "\n    <figure class=\"post__image post__image--center\">\n      <img loading=\"lazy\" src=\"https://cyancumulus.github.io/portfolio/media/posts/29/Hua-Yang-Nian-Hua-1-copy.JPG\" height=\"2138\" width=\"1538\" alt=\"\"  sizes=\"(max-width: 1024px) 100vw, 1024px\" srcset=\"https://cyancumulus.github.io/portfolio/media/posts/29/responsive/Hua-Yang-Nian-Hua-1-copy-xs.JPG 300w ,https://cyancumulus.github.io/portfolio/media/posts/29/responsive/Hua-Yang-Nian-Hua-1-copy-sm.JPG 480w ,https://cyancumulus.github.io/portfolio/media/posts/29/responsive/Hua-Yang-Nian-Hua-1-copy-md.JPG 768w ,https://cyancumulus.github.io/portfolio/media/posts/29/responsive/Hua-Yang-Nian-Hua-1-copy-lg.JPG 1024w\">\n      <figcaption>In the Mood for Love: a Poster (stripped), November 2026. Digital, 8.5 x 11 in.</figcaption>\n    </figure>",
+            "image": "https://cyancumulus.github.io/portfolio/media/posts/29/Hua-Yang-Nian-Hua-2-copy.JPG",
+            "author": {
+                "name": "Cyan Chao"
+            },
+            "tags": [
+                   "Poster",
+                   "Illustration",
+                   "Digital"
+            ],
+            "date_published": "2026-11-23T19:16:00-08:00",
+            "date_modified": "2026-12-23T19:17:26-08:00"
+        },
+        {
+            "id": "https://cyancumulus.github.io/portfolio/transcendence/",
+            "url": "https://cyancumulus.github.io/portfolio/transcendence/",
+            "title": "Transcendence",
+            "content_html": "\n  <p>\n    \n  </p>",
+            "image": "https://cyancumulus.github.io/portfolio/media/posts/27/Transcendence-copy.JPG",
+            "author": {
+                "name": "Cyan Chao"
+            },
+            "tags": [
+                   "Illustration",
+                   "Digital"
+            ],
+            "date_published": "2026-05-23T19:06:00-07:00",
+            "date_modified": "2026-12-23T19:07:09-08:00"
+        },
+        {
+            "id": "https://cyancumulus.github.io/portfolio/sqirytus/",
+            "url": "https://cyancumulus.github.io/portfolio/sqirytus/",
+            "title": "Sqirytus",
+            "summary": "An Alcoholic product for octopuses.&nbsp;",
+            "content_html": "\n  <p>\n    An Alcoholic product for octopuses.&nbsp;\n  </p>",
+            "image": "https://cyancumulus.github.io/portfolio/media/posts/19/IMG_1018-copy.JPG",
+            "author": {
+                "name": "Cyan Chao"
+            },
+            "tags": [
+                   "Illustration",
+                   "Digital"
+            ],
+            "date_published": "2026-04-23T17:42:00-07:00",
+            "date_modified": "2026-12-23T18:46:34-08:00"
+        },
+        {
+            "id": "https://cyancumulus.github.io/portfolio/con-brio-3/",
+            "url": "https://cyancumulus.github.io/portfolio/con-brio-3/",
+            "title": "Con Brio",
+            "summary": "April 10, 2026. Con Brio is a series of handmade books that&hellip;",
+            "content_html": "<div><div class=\"banner-CB_b\"></div></div>\n\n  <p>\n    April 10, 2026.\n  </p>\n\n  <p>\n    Con Brio is a series of handmade books that retell and illustrate stories about death across time and cultures. After my near-death experience, I wanted to face death not with fear or avoidance, but with courage, sorrow, dignity, love, and openness. Each book is riso-printed and bound by boards and book cloth, and I edit, print, and make every one by hand.\n  </p>\n\n  <p class=\"align-center\">\n    <a href=\"https://cyancumulus.github.io/portfolio/con-brio/\">&lt; Read the Story &gt;</a>\n  </p>\n\n    <figure class=\"img-left post__image post__image--center\">\n      <img loading=\"lazy\" src=\"https://cyancumulus.github.io/portfolio/media/posts/4/IMG_7853-1.jpg\" height=\"5600\" width=\"4200\" alt=\"\"  sizes=\"(max-width: 1024px) 100vw, 1024px\" srcset=\"https://cyancumulus.github.io/portfolio/media/posts/4/responsive/IMG_7853-1-xs.jpg 300w ,https://cyancumulus.github.io/portfolio/media/posts/4/responsive/IMG_7853-1-sm.jpg 480w ,https://cyancumulus.github.io/portfolio/media/posts/4/responsive/IMG_7853-1-md.jpg 768w ,https://cyancumulus.github.io/portfolio/media/posts/4/responsive/IMG_7853-1-lg.jpg 1024w\">\n      \n    </figure>\n\n    <figure class=\"img-right post__image post__image--center\">\n      <img loading=\"lazy\" src=\"https://cyancumulus.github.io/portfolio/media/posts/4/IMG_7855-1.jpg\" height=\"3867\" width=\"2900\" alt=\"\"  sizes=\"(max-width: 1024px) 100vw, 1024px\" srcset=\"https://cyancumulus.github.io/portfolio/media/posts/4/responsive/IMG_7855-1-xs.jpg 300w ,https://cyancumulus.github.io/portfolio/media/posts/4/responsive/IMG_7855-1-sm.jpg 480w ,https://cyancumulus.github.io/portfolio/media/posts/4/responsive/IMG_7855-1-md.jpg 768w ,https://cyancumulus.github.io/portfolio/media/posts/4/responsive/IMG_7855-1-lg.jpg 1024w\">\n      \n    </figure>\n\n    <figure class=\"post__image post__image--center\">\n      <img loading=\"lazy\" src=\"https://cyancumulus.github.io/portfolio/media/posts/4/_A9A7749-copy.jpeg\" height=\"1333\" width=\"2000\" alt=\"\"  sizes=\"(max-width: 1024px) 100vw, 1024px\" srcset=\"https://cyancumulus.github.io/portfolio/media/posts/4/responsive/_A9A7749-copy-xs.jpeg 300w ,https://cyancumulus.github.io/portfolio/media/posts/4/responsive/_A9A7749-copy-sm.jpeg 480w ,https://cyancumulus.github.io/portfolio/media/posts/4/responsive/_A9A7749-copy-md.jpeg 768w ,https://cyancumulus.github.io/portfolio/media/posts/4/responsive/_A9A7749-copy-lg.jpeg 1024w\">\n      \n    </figure>\n\n  <p>\n    Illustrations:\n  </p>\n\n    <figure class=\"img-left post__image post__image--center\">\n      <img loading=\"lazy\" src=\"https://cyancumulus.github.io/portfolio/media/posts/4/IMG_1060-copy-2.JPG\" height=\"4800\" width=\"2850\" alt=\"\"  sizes=\"(max-width: 1024px) 100vw, 1024px\" srcset=\"https://cyancumulus.github.io/portfolio/media/posts/4/responsive/IMG_1060-copy-2-xs.JPG 300w ,https://cyancumulus.github.io/portfolio/media/posts/4/responsive/IMG_1060-copy-2-sm.JPG 480w ,https://cyancumulus.github.io/portfolio/media/posts/4/responsive/IMG_1060-copy-2-md.JPG 768w ,https://cyancumulus.github.io/portfolio/media/posts/4/responsive/IMG_1060-copy-2-lg.JPG 1024w\">\n      <figcaption>ICARUS (Ἴκαρος), April 2026. Digital & Risogrpah, 3.7 x 6.2 in. </figcaption>\n    </figure>\n\n    <figure class=\"img-right post__image post__image--center\">\n      <img loading=\"lazy\" src=\"https://cyancumulus.github.io/portfolio/media/posts/4/IMG_1057-copy-2.JPG\" height=\"2000\" width=\"1188\" alt=\"\"  sizes=\"(max-width: 1024px) 100vw, 1024px\" srcset=\"https://cyancumulus.github.io/portfolio/media/posts/4/responsive/IMG_1057-copy-2-xs.JPG 300w ,https://cyancumulus.github.io/portfolio/media/posts/4/responsive/IMG_1057-copy-2-sm.JPG 480w ,https://cyancumulus.github.io/portfolio/media/posts/4/responsive/IMG_1057-copy-2-md.JPG 768w ,https://cyancumulus.github.io/portfolio/media/posts/4/responsive/IMG_1057-copy-2-lg.JPG 1024w\">\n      <figcaption>ENKIDU (𒂗𒆠𒄭), April 2026. Digital & Risogrpah, 3.7 x 6.2 in. </figcaption>\n    </figure>\n\n    <figure class=\"img-left post__image post__image--center\">\n      <img loading=\"lazy\" src=\"https://cyancumulus.github.io/portfolio/media/posts/4/IMG_1058-copy-2.JPG\" height=\"4800\" width=\"2850\" alt=\"\"  sizes=\"(max-width: 1024px) 100vw, 1024px\" srcset=\"https://cyancumulus.github.io/portfolio/media/posts/4/responsive/IMG_1058-copy-2-xs.JPG 300w ,https://cyancumulus.github.io/portfolio/media/posts/4/responsive/IMG_1058-copy-2-sm.JPG 480w ,https://cyancumulus.github.io/portfolio/media/posts/4/responsive/IMG_1058-copy-2-md.JPG 768w ,https://cyancumulus.github.io/portfolio/media/posts/4/responsive/IMG_1058-copy-2-lg.JPG 1024w\">\n      <figcaption>GUAN YU (關羽), April 2026. Digital & Risogrpah, 3.7 x 6.2 in.</figcaption>\n    </figure>\n\n    <figure class=\"img-right post__image post__image--center\">\n      <img loading=\"lazy\" src=\"https://cyancumulus.github.io/portfolio/media/posts/4/IMG_1059-copy-2.JPG\" height=\"4800\" width=\"2850\" alt=\"\"  sizes=\"(max-width: 1024px) 100vw, 1024px\" srcset=\"https://cyancumulus.github.io/portfolio/media/posts/4/responsive/IMG_1059-copy-2-xs.JPG 300w ,https://cyancumulus.github.io/portfolio/media/posts/4/responsive/IMG_1059-copy-2-sm.JPG 480w ,https://cyancumulus.github.io/portfolio/media/posts/4/responsive/IMG_1059-copy-2-md.JPG 768w ,https://cyancumulus.github.io/portfolio/media/posts/4/responsive/IMG_1059-copy-2-lg.JPG 1024w\">\n      <figcaption>RAGNAR LOTHBROK (Ragnarr Loðbrók), April 2026. Digital & Risogrpah, 3.7 x 6.2 in.</figcaption>\n    </figure>\n\n  <p>\n    \n  </p>",
+            "image": "https://cyancumulus.github.io/portfolio/media/posts/4/IMG_7844-1-2.jpg",
+            "author": {
+                "name": "Cyan Chao"
+            },
+            "tags": [
+                   "Series",
+                   "Print",
+                   "Mixed Media",
+                   "Illustration"
+            ],
+            "date_published": "2026-04-22T20:35:00-07:00",
+            "date_modified": "2026-12-23T18:49:27-08:00"
+        },
+        {
+            "id": "https://cyancumulus.github.io/portfolio/for-entropy/",
+            "url": "https://cyancumulus.github.io/portfolio/for-entropy/",
+            "title": "For Entropy",
+            "summary": "&lt;Link&gt;",
+            "content_html": "\n  <p>\n    <a href=\"https://youtu.be/k7XMSiAiigI\" target=\"_blank\">&lt;Link&gt;</a>\n  </p>\n\n  <p>\n    \n  </p>",
+            "image": "https://cyancumulus.github.io/portfolio/media/posts/32/Screenshot-2026-12-24-at-02.37.41-2.png",
+            "author": {
+                "name": "Cyan Chao"
+            },
+            "tags": [
+                   "Multimedia"
+            ],
+            "date_published": "2026-02-10T02:42:00-08:00",
+            "date_modified": "2026-12-24T02:45:37-08:00"
+        },
+        {
+            "id": "https://cyancumulus.github.io/portfolio/ai-slop-ouroboros/",
+            "url": "https://cyancumulus.github.io/portfolio/ai-slop-ouroboros/",
+            "title": "AI Slop: Ouroboros",
+            "content_html": "\n  <p>\n    \n  </p>",
+            "image": "https://cyancumulus.github.io/portfolio/media/posts/26/AI-Slop_Ouroboros.jpg",
+            "author": {
+                "name": "Cyan Chao"
+            },
+            "tags": [
+                   "Doodle",
+                   "Digital"
+            ],
+            "date_published": "2026-01-23T19:03:00-08:00",
+            "date_modified": "2026-12-23T19:07:15-08:00"
+        }
+    ]
+}
