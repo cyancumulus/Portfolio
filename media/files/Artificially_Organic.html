@@ -3,16 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Arcs</title>
+<title>Artificially Organic</title>
 <style>
   html, body { margin: 0; height: 100%; overflow: hidden; background: #f3eee2; font-family: serif; }
   canvas { display: block; touch-action: none; }
-  #hint { position: fixed; top: 50%; width: 100%; text-align: center; color: #1f2a44; pointer-events: none; }
 </style>
 <script src="https://cdn.jsdelivr.net/npm/p5@1.11.13/lib/p5.min.js"></script>
 </head>
 <body>
-<div id="hint">Click or tap to begin</div>
 
 <script>
 const PAPER = '#f3eee2';
@@ -112,7 +110,6 @@ function mousePressed(e) {
     tint = 0;
     paintPaper();
   }
-  document.getElementById('hint').hidden = true;
   const r = 60;
   const cx = constrain(mouseX - r, margin + r, width - margin - r);
   const cy = constrain(mouseY, margin + r, height - margin - r);
