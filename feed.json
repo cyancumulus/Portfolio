@@ -150,8 +150,8 @@
             "id": "https://cyancumulus.github.io/Portfolio/for-entropy/",
             "url": "https://cyancumulus.github.io/Portfolio/for-entropy/",
             "title": "For Entropy",
-            "summary": "&lt;Link&gt;",
-            "content_html": "\n  <p>\n    <a href=\"https://youtu.be/k7XMSiAiigI\" target=\"_blank\">&lt;Link&gt;</a>\n  </p>",
+            "summary": "<svg class=\"fi fi-youtube\" width=\"24px\" height=\"24px\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><use href=\"https://cyancumulus.github.io/Portfolio/media/plugins/featherIcons/feather-sprite.svg#youtube\" /></svg>&nbsp;Portal",
+            "content_html": "\n  <p>\n    <svg class=\"fi fi-youtube\" width=\"24px\" height=\"24px\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><use href=\"https://cyancumulus.github.io/Portfolio/media/plugins/featherIcons/feather-sprite.svg#youtube\" /></svg>&nbsp;<a href=\"https://youtu.be/k7XMSiAiigI\" target=\"_blank\">Portal</a>\n  </p>",
             "image": "https://cyancumulus.github.io/Portfolio/media/posts/32/Screenshot-2026-12-24-at-02.37.41-2.png",
             "author": {
                 "name": "Cyan Chao"
@@ -160,7 +160,7 @@
                    "Multimedia"
             ],
             "date_published": "2026-02-10T02:42:00-08:00",
-            "date_modified": "2026-12-24T21:02:48-08:00"
+            "date_modified": "2026-12-24T22:29:18-08:00"
         },
         {
             "id": "https://cyancumulus.github.io/Portfolio/ai-slop-ouroboros/",

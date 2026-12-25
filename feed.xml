@@ -3,7 +3,7 @@
     <title>Cyan Chao</title>
     <link href="https://cyancumulus.github.io/Portfolio/feed.xml" rel="self" />
     <link href="https://cyancumulus.github.io/Portfolio" />
-    <updated>2026-12-24T21:02:48-08:00</updated>
+    <updated>2026-12-24T22:29:18-08:00</updated>
     <author>
         <name>Cyan Chao</name>
     </author>
@@ -377,7 +377,7 @@
             <summary type="html">
                 <![CDATA[
                         <img src="https://cyancumulus.github.io/Portfolio/media/posts/32/Screenshot-2026-12-24-at-02.37.41-2.png" alt="" />
-                    &lt;Link&gt;
+                    <svg class="fi fi-youtube" width="24px" height="24px" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><use href="https://cyancumulus.github.io/Portfolio/media/plugins/featherIcons/feather-sprite.svg#youtube" /></svg>&nbsp;Portal
                 ]]>
             </summary>
         <content type="html">
@@ -385,7 +385,7 @@
                     <p><img src="https://cyancumulus.github.io/Portfolio/media/posts/32/Screenshot-2026-12-24-at-02.37.41-2.png" class="type:primaryImage" alt="" /></p>
                 
   <p>
-    <a href="https://youtu.be/k7XMSiAiigI" target="_blank">&lt;Link&gt;</a>
+    <svg class="fi fi-youtube" width="24px" height="24px" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><use href="https://cyancumulus.github.io/Portfolio/media/plugins/featherIcons/feather-sprite.svg#youtube" /></svg>&nbsp;<a href="https://youtu.be/k7XMSiAiigI" target="_blank">Portal</a>
   </p>
             ]]>
         </content>
