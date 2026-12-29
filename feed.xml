@@ -3,12 +3,41 @@
     <title>Cyan Chao</title>
     <link href="https://cyancumulus.github.io/Portfolio/feed.xml" rel="self" />
     <link href="https://cyancumulus.github.io/Portfolio" />
-    <updated>2026-12-24T22:29:18-08:00</updated>
+    <updated>2026-12-29T15:10:48-08:00</updated>
     <author>
         <name>Cyan Chao</name>
     </author>
     <id>https://cyancumulus.github.io/Portfolio</id>
 
+    <entry>
+        <title>2026 Year-end Collection</title>
+        <author>
+            <name>Cyan Chao</name>
+        </author>
+        <link href="https://cyancumulus.github.io/Portfolio/2026-year-end-collection/"/>
+        <id>https://cyancumulus.github.io/Portfolio/2026-year-end-collection/</id>
+        <media:content url="https://cyancumulus.github.io/Portfolio/media/posts/44/St.-Lucia-Gros-Piton-copy.jpg" medium="image" />
+            <category term="Doodle"/>
+            <category term="Acrylic"/>
+
+        <updated>2026-12-29T15:10:19-08:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://cyancumulus.github.io/Portfolio/media/posts/44/St.-Lucia-Gros-Piton-copy.jpg" alt="" />
+                    Pepper, December 2026. Acrylic on Canvas, 5 x 7 in.
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://cyancumulus.github.io/Portfolio/media/posts/44/St.-Lucia-Gros-Piton-copy.jpg" class="type:primaryImage" alt="" /></p>
+                
+    <figure class="post__image post__image--center">
+      <img loading="lazy" src="https://cyancumulus.github.io/Portfolio/media/posts/44/Pepper-copy.jpg" height="2747" width="3871" alt=""  sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://cyancumulus.github.io/Portfolio/media/posts/44/responsive/Pepper-copy-xs.jpg 300w ,https://cyancumulus.github.io/Portfolio/media/posts/44/responsive/Pepper-copy-sm.jpg 480w ,https://cyancumulus.github.io/Portfolio/media/posts/44/responsive/Pepper-copy-md.jpg 768w ,https://cyancumulus.github.io/Portfolio/media/posts/44/responsive/Pepper-copy-lg.jpg 1024w">
+      <figcaption>Pepper, December 2026. Acrylic on Canvas, 5 x 7 in.</figcaption>
+    </figure>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>Portrait_2026</title>
         <author>
@@ -386,29 +415,6 @@
                 
   <p>
     <svg class="fi fi-youtube" width="24px" height="24px" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><use href="https://cyancumulus.github.io/Portfolio/media/plugins/featherIcons/feather-sprite.svg#youtube" /></svg>&nbsp;<a href="https://youtu.be/k7XMSiAiigI" target="_blank">Portal</a>
-  </p>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>AI Slop: Ouroboros</title>
-        <author>
-            <name>Cyan Chao</name>
-        </author>
-        <link href="https://cyancumulus.github.io/Portfolio/ai-slop-ouroboros/"/>
-        <id>https://cyancumulus.github.io/Portfolio/ai-slop-ouroboros/</id>
-        <media:content url="https://cyancumulus.github.io/Portfolio/media/posts/26/AI-Slop_Ouroboros.jpg" medium="image" />
-            <category term="Doodle"/>
-            <category term="Digital"/>
-
-        <updated>2026-01-23T19:03:00-08:00</updated>
-            <summary></summary>
-        <content type="html">
-            <![CDATA[
-                    <p><img src="https://cyancumulus.github.io/Portfolio/media/posts/26/AI-Slop_Ouroboros.jpg" class="type:primaryImage" alt="" /></p>
-                
-  <p>
-    
   </p>
             ]]>
         </content>
